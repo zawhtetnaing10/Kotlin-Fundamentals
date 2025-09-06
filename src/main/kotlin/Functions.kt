@@ -1,4 +1,9 @@
 // Normal function. First class citizen
+fun saySomething(num : Int, function : () -> Unit){
+    println("Saying something $num")
+    function()
+}
+
 fun greet() {
     println("Hello")
 }
@@ -61,4 +66,8 @@ fun main() {
     // Function as return type
     val logger = createLogger("console")
     logger("This is the message")
+
+    saySomething(3){
+
+    }
 }

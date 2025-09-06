@@ -32,4 +32,8 @@ fun main(){
     } ?: run {
         println("count is null")
     }
+
+    lateinit var game : String
+    game = "Sekiro"
+    println(game)
 }

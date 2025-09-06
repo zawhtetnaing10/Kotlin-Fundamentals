@@ -11,7 +11,7 @@ open class Software(
     }
 }
 
-class MobileApp(name: String) : Software(name)
+class MobileApp(name: String, val buildNumber : Int) : Software(name)
 
 // Abstract class
 abstract class ComputerPart(val name: String){
@@ -67,7 +67,7 @@ fun main() {
     // Normal inheritance
     val chatGpt = Software(name = "Chatgpt")
     println(chatGpt)
-    val facebook = MobileApp(name = "Facebook")
+    val facebook = MobileApp(name = "Facebook", buildNumber = 1)
     println(facebook)
     facebook.release()
 
